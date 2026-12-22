@@ -1,75 +1,126 @@
-<?xml version="1.0" encoding="utf-8" ?>
-<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:ns0="https://www.w3.org/ns/dcat#"
-  xmlns:ns1="https://w3id.org/gnss-dcat-ap/gnss#"
-  xmlns:dc="http://purl.org/dc/terms/"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:ns2="http://www.w3.org/ns/adms#"
-  xmlns:ns3="https://gnss.be/vocab/2023/gnss#">
-
-  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal">
-    <rdf:type rdf:resource="https://www.w3.org/ns/dcat#PeriodOfTime"/>
-    <ns0:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-01T23:59:30</ns0:endDate>
-    <ns0:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-01T00:00:00</ns0:startDate>
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:adms="http://www.w3.org/ns/adms#"
+   xmlns:dcat="http://www.w3.org/ns/dcat#"
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:foaf="http://xmlns.com/foaf/0.1/"
+   xmlns:gnss="https://gnss.be/vocab/2025/gnss#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:prov="http://www.w3.org/ns/prov#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:schema1="http://schema.org/"
+   xmlns:spdx="http://spdx.org/rdf/terms#"
+>
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#service">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#DataService"/>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:creator rdf:resource="https://ror.org/00hjks330"/>
+    <dct:description xml:lang="en">Linked data endpoint for the daily RINEX data of the EUREF Permanent GNSS Network Historical Data Center</dct:description>
+    <dct:publisher rdf:resource="https://ror.org/00hjks330"/>
+    <dct:title xml:lang="en">EPN (meta)data endpoint</dct:title>
+    <dcat:endpointDescription rdf:resource="https://gnss.be/documentation.php"/>
+    <dcat:endpointDescription rdf:resource="https://gnss.be/api/v1/epn/doc"/>
+    <dcat:endpointDescription rdf:resource="https://gnss.be/api/v1/epn/doc/swagger/swagger.yaml"/>
+    <dcat:endpointURL rdf:resource="https://gnss.be/api/v1/epn/distribution/BRUX00BEL/2023/244/3"/>
+    <dcat:keyword>JSON-LD</dcat:keyword>
+    <dcat:keyword>244</dcat:keyword>
+    <dcat:keyword>24 h</dcat:keyword>
+    <dcat:keyword>JSON</dcat:keyword>
+    <dcat:keyword>GNSS Dataset</dcat:keyword>
+    <dcat:keyword>BRUX00BEL</dcat:keyword>
+    <dcat:keyword>EPN Historical Data Center</dcat:keyword>
+    <dcat:keyword>API</dcat:keyword>
+    <dcat:keyword>observation data</dcat:keyword>
+    <dcat:keyword>30 s</dcat:keyword>
+    <dcat:keyword>2023</dcat:keyword>
+    <dcat:keyword>REST</dcat:keyword>
+    <dcat:keyword>search-endpoint</dcat:keyword>
+    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://gnss.be/APIchangelog.php#V1.2</owl:versionInfo>
+    <dcat:servesDataset rdf:resource="https://w3id.org/EUREF-HDC/BRUX00BEL"/>
+    <dcat:version>API V1.2</dcat:version>
   </rdf:Description>
-
+  <rdf:Description rdf:about="https://w3id.org/moid/datadistributor.6409a3893fe0d347d90261de">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#DataService"/>
+    <dct:description xml:lang="en">EPN Regional Data Centre accepting data from all EPN stations.</dct:description>
+    <dct:description xml:lang="en">EPN Regional Data Centre</dct:description>
+    <dct:publisher rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#provenance_creator"/>
+    <dct:title xml:lang="en">BEV</dct:title>
+    <dcat:endpointURL rdf:resource="ftp://gnss.bev.gv.at/pub/"/>
+    <schema1:identifier rdf:resource="https://w3id.org/moid/datadistributor.6409a3893fe0d347d90261de"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsheader">
-    <ns1:antenna>
-      <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#antenna">
-        <ns1:igsModelCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JAVRINGANT_DM   SCIS</ns1:igsModelCode>
-        <ns1:marker-arpEastEcc rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</ns1:marker-arpEastEcc>
-        <ns1:marker-arpNorthEcc rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.001</ns1:marker-arpNorthEcc>
-        <ns1:marker-arpUpEcc rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4689</ns1:marker-arpUpEcc>
-      </rdf:Description>
-    </ns1:antenna>
-
-    <ns1:interval rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">30</ns1:interval>
-    <ns1:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-01T00:00:00</ns1:issued>
-    <ns1:markerName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BRUX00BEL</ns1:markerName>
-    <ns1:receiver>
-      <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#receiver">
-        <ns1:firmware_version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5.5.0</ns1:firmware_version>
-        <ns1:igsModelCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SEPT POLARX5TR</ns1:igsModelCode>
-      </rdf:Description>
-    </ns1:receiver>
-
-    <ns1:rinexVersion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3.04</ns1:rinexVersion>
-    <ns1:temporal rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal"/>
+    <rdf:type rdf:resource="https://gnss.be/vocab/2025/gnss#OBSHeader"/>
+    <gnss:antenna rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#antenna"/>
+    <gnss:interval rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">30</gnss:interval>
+    <gnss:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-01T00:00:00</gnss:issued>
+    <gnss:markerName>BRUX00BEL</gnss:markerName>
+    <gnss:receiver rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#receiver"/>
+    <gnss:rinexVersion>3.04</gnss:rinexVersion>
+    <gnss:temporal rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal"/>
   </rdf:Description>
-
-  <ns0:Distribution rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3">
-    <dc:checksum>
-      <dc:Checksum rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#checksum">
-        <dc:checksumAlgorithm rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MD5</dc:checksumAlgorithm>
-        <dc:checksumValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0a2eae25971122aa9dad16b1b2d5d8a7</dc:checksumValue>
-      </dc:Checksum>
-    </dc:checksum>
-
-    <dc:conformsTo rdf:resource="https://gnss.be/PID/standard#hatanaka"/>
-    <dc:description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Daily RINEX data of the GNSS station BRUX00BEL for DOY 244 of 2023</dc:description>
-    <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-01T00:00:00</dc:issued>
-    <dc:license rdf:resource="https://w3id.org/EUREF-HDC/BRUX00BEL#license"/>
-    <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-08T04:42:16</dc:modified>
-    <dc:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz</dc:title>
-    <owl:versionIRI rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://gnss.be/vocab/2025/gnss#</owl:versionIRI>
-    <ns2:status rdf:resource="https://publications.europa.eu/resource/authority/distribution-status/COMPLETED"/>
-    <ns1:obsData>
-      <ns1:OBSData rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsdata">
-        <ns3:format rdf:resource="https://gnss.be/PID/standard/RINEX"/>
-        <ns1:compressFormat rdf:resource="https://gnss.be/PID/standard/hatanaka"/>
-        <ns1:frequency rdf:resource="http://purl.org/cld/freq/daily"/>
-        <ns1:obsHeader rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsheader"/>
-        <ns1:station rdf:resource="https://w3id.org/EUREF-HDC/BRUX00BEL#station"/>
-      </ns1:OBSData>
-    </ns1:obsData>
-
-    <ns0:accessURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://epncb.oma.be/pub/RINEX/2023/244/BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz</ns0:accessURL>
-    <ns0:compressFormat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">application/x-gzip</ns0:compressFormat>
-    <ns0:dataset rdf:resource="https://w3id.org/EUREF-HDC/BRUX00BEL"/>
-    <ns0:downloadURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://epncb.oma.be/pub/RINEX/2023/244/BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz</ns0:downloadURL>
-    <ns0:mediaType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">application/octet-stream</ns0:mediaType>
-    <ns0:temporal rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal"/>
-    <ns0:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNSS-DCAT-AP v2025 - API v1.x</ns0:version>
-  </ns0:Distribution>
-
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#antenna">
+    <rdf:type rdf:resource="https://gnss.be/vocab/2025/gnss#Antenna"/>
+    <gnss:igsModelCode>JAVRINGANT_DM   SCIS</gnss:igsModelCode>
+    <gnss:marker-arpEastEcc rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</gnss:marker-arpEastEcc>
+    <gnss:marker-arpNorthEcc rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.001</gnss:marker-arpNorthEcc>
+    <gnss:marker-arpUpEcc rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4689</gnss:marker-arpUpEcc>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#provenance_creator">
+    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+    <foaf:name xml:lang="en">Federal Office of Metrology and Surveying</foaf:name>
+    <schema1:identifier>https://ror.org/038680g19</schema1:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsdata">
+    <rdf:type rdf:resource="https://gnss.be/vocab/2025/gnss#OBSData"/>
+    <gnss:compressFormat rdf:resource="https://w3id.org/GNSS-BE-REPO/standard/hatanaka"/>
+    <gnss:format rdf:resource="https://w3id.org/GNSS-BE-REPO/standard/RINEX"/>
+    <gnss:frequency rdf:resource="http://purl.org/cld/freq/daily"/>
+    <gnss:obsHeader rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsheader"/>
+    <gnss:station rdf:resource="https://w3id.org/EUREF-HDC/BRUX00BEL#station"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessService rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#service"/>
+    <dcat:accessURL rdf:resource="https://epncb.oma.be/pub/RINEX/2023/244/BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz"/>
+    <adms:status rdf:resource="http://publications.europa.eu/resource/authority/distribution-status/COMPLETED"/>
+    <dcat:compressFormat rdf:resource="https://www.iana.org/assignments/media-types/application/gzip"/>
+    <dct:conformsTo rdf:resource="https://w3id.org/GNSS-BE-REPO/standard/hatanaka"/>
+    <dct:description>Daily RINEX data of the GNSS station BRUX00BEL for DOY 244 of 2023</dct:description>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/GZIP"/>
+    <dct:isPartOf rdf:resource="https://w3id.org/EUREF-HDC/BRUX00BEL"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-01T00:00:00</dct:issued>
+    <dct:license rdf:resource="https://w3id.org/EUREF-HDC/BRUX00BEL#license"/>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-08T04:42:16</dct:modified>
+    <dct:temporal rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal"/>
+    <dct:title>BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz</dct:title>
+    <dcat:downloadURL rdf:resource="https://epncb.oma.be/pub/RINEX/2023/244/BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz"/>
+    <gnss:obsData rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsdata"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/octet-stream"/>
+    <prov:wasGeneratedBy rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#provenance"/>
+    <spdx:checksum rdf:resource="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#checksum"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal">
+    <rdf:type rdf:resource="http://purl.org/dc/terms/PeriodOfTime"/>
+    <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-01T23:59:30</dcat:endDate>
+    <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-01T00:00:00</dcat:startDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#receiver">
+    <rdf:type rdf:resource="https://gnss.be/vocab/2025/gnss#Receiver"/>
+    <gnss:firmwareVersion>5.5.0</gnss:firmwareVersion>
+    <gnss:igsModelCode>SEPT POLARX5TR</gnss:igsModelCode>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ror.org/00hjks330">
+    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+    <foaf:name xml:lang="en">Royal Observatory of Belgium</foaf:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#provenance">
+    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    <prov:startedAtTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-09-02T00:00:00</prov:startedAtTime>
+    <prov:used rdf:resource="https://w3id.org/moid/datadistributor.6409a3893fe0d347d90261de"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#checksum">
+    <rdf:type rdf:resource="http://spdx.org/rdf/terms#Checksum"/>
+    <spdx:algorithm rdf:resource="http://spdx.org/rdf/terms#checksumAlgorithm_md5"/>
+    <spdx:checksumValue rdf:datatype="http://www.w3.org/2001/XMLSchema#hexBinary">0a2eae25971122aa9dad16b1b2d5d8a7</spdx:checksumValue>
+  </rdf:Description>
 </rdf:RDF>

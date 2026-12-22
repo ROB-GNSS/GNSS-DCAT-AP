@@ -1,20 +1,20 @@
 {
   "@context": {
-    "@vocab": "https://www.w3.org/ns/dcat#",
+    "@vocab": "http://www.w3.org/ns/dcat#",
     "adms": "http://www.w3.org/ns/adms#",
-    "dcat": "https://www.w3.org/ns/dcat#",
+    "dcat": "http://www.w3.org/ns/dcat#",
     "dcatap": "http://data.europa.eu/r5r/",
     "dct": "http://purl.org/dc/terms/",
     "dctype": "http://purl.org/dc/dcmitype/",
     "foaf": "http://xmlns.com/foaf/0.1/",
-    "gnss": "https://w3id.org/gnss-dcat-ap/gnss#",
+    "gnss": "https://gnss.be/vocab/2025/gnss#",
     "locn": "http://www.w3.org/ns/locn#",
     "odrl": "http://www.w3.org/ns/odrl/2/",
     "owl": "http://www.w3.org/2002/07/owl#",
-    "prov": "http://www.w3.org/ns/prov",
+    "prov": "http://www.w3.org/ns/prov#",
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
-    "schema": "https://schema.org/",
+    "schema": "http://schema.org/",
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "spdx": "http://spdx.org/rdf/terms#",
     "time": "http://www.w3.org/2006/time#",
@@ -25,8 +25,73 @@
   },
   "@graph": [
     {
+      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#provenance_creator",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@language": "en",
+        "@value": "Federal Office of Metrology and Surveying"
+      },
+      "schema:identifier": "https://ror.org/038680g19"
+    },
+    {
+      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3",
+      "@type": "Distribution",
+      "accessService": {
+        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#service"
+      },
+      "accessURL": {
+        "@id": "https://epncb.oma.be/pub/RINEX/2023/244/BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz"
+      },
+      "adms:status": {
+        "@id": "http://publications.europa.eu/resource/authority/distribution-status/COMPLETED"
+      },
+      "compressFormat": {
+        "@id": "https://www.iana.org/assignments/media-types/application/gzip"
+      },
+      "dct:conformsTo": {
+        "@id": "https://w3id.org/GNSS-BE-REPO/standard/hatanaka"
+      },
+      "dct:description": "Daily RINEX data of the GNSS station BRUX00BEL for DOY 244 of 2023",
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/GZIP"
+      },
+      "dct:isPartOf": {
+        "@id": "https://w3id.org/EUREF-HDC/BRUX00BEL"
+      },
+      "dct:issued": {
+        "@type": "xsd:dateTime",
+        "@value": "2023-09-01T00:00:00"
+      },
+      "dct:license": {
+        "@id": "https://w3id.org/EUREF-HDC/BRUX00BEL#license"
+      },
+      "dct:modified": {
+        "@type": "xsd:dateTime",
+        "@value": "2023-09-08T04:42:16"
+      },
+      "dct:temporal": {
+        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal"
+      },
+      "dct:title": "BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz",
+      "downloadURL": {
+        "@id": "https://epncb.oma.be/pub/RINEX/2023/244/BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz"
+      },
+      "gnss:obsData": {
+        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsdata"
+      },
+      "mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/octet-stream"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#provenance"
+      },
+      "spdx:checksum": {
+        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#checksum"
+      }
+    },
+    {
       "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal",
-      "@type": "PeriodOfTime",
+      "@type": "dct:PeriodOfTime",
       "endDate": {
         "@type": "xsd:dateTime",
         "@value": "2023-09-01T23:59:30"
@@ -37,7 +102,74 @@
       }
     },
     {
+      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#antenna",
+      "@type": "gnss:Antenna",
+      "gnss:igsModelCode": "JAVRINGANT_DM   SCIS",
+      "gnss:marker-arpEastEcc": {
+        "@type": "xsd:float",
+        "@value": "0.0"
+      },
+      "gnss:marker-arpNorthEcc": {
+        "@type": "xsd:float",
+        "@value": "0.001"
+      },
+      "gnss:marker-arpUpEcc": {
+        "@type": "xsd:float",
+        "@value": "0.4689"
+      }
+    },
+    {
+      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsdata",
+      "@type": "gnss:OBSData",
+      "gnss:compressFormat": {
+        "@id": "https://w3id.org/GNSS-BE-REPO/standard/hatanaka"
+      },
+      "gnss:format": {
+        "@id": "https://w3id.org/GNSS-BE-REPO/standard/RINEX"
+      },
+      "gnss:frequency": {
+        "@id": "http://purl.org/cld/freq/daily"
+      },
+      "gnss:obsHeader": {
+        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsheader"
+      },
+      "gnss:station": {
+        "@id": "https://w3id.org/EUREF-HDC/BRUX00BEL#station"
+      }
+    },
+    {
+      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#checksum",
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": {
+        "@id": "spdx:checksumAlgorithm_md5"
+      },
+      "spdx:checksumValue": {
+        "@type": "xsd:hexBinary",
+        "@value": "0a2eae25971122aa9dad16b1b2d5d8a7"
+      }
+    },
+    {
+      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#provenance",
+      "@type": "prov:Activity",
+      "prov:startedAtTime": {
+        "@type": "xsd:dateTime",
+        "@value": "2023-09-02T00:00:00"
+      },
+      "prov:used": {
+        "@id": "https://w3id.org/moid/datadistributor.6409a3893fe0d347d90261de"
+      }
+    },
+    {
+      "@id": "https://ror.org/00hjks330",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@language": "en",
+        "@value": "Royal Observatory of Belgium"
+      }
+    },
+    {
       "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsheader",
+      "@type": "gnss:OBSHeader",
       "gnss:antenna": {
         "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#antenna"
       },
@@ -59,100 +191,95 @@
       }
     },
     {
-      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3",
-      "@type": "Distribution",
-      "accessURL": {
-        "@type": "xsd:anyURI",
-        "@value": "https://epncb.oma.be/pub/RINEX/2023/244/BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz"
+      "@id": "https://w3id.org/moid/datadistributor.6409a3893fe0d347d90261de",
+      "@type": "DataService",
+      "dct:description": [
+        {
+          "@language": "en",
+          "@value": "EPN Regional Data Centre accepting data from all EPN stations."
+        },
+        {
+          "@language": "en",
+          "@value": "EPN Regional Data Centre"
+        }
+      ],
+      "dct:publisher": {
+        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#provenance_creator"
       },
-      "adms:status": {
-        "@id": "https://publications.europa.eu/resource/authority/distribution-status/COMPLETED"
+      "dct:title": {
+        "@language": "en",
+        "@value": "BEV"
       },
-      "compressFormat": "application/x-gzip",
-      "dataset": {
-        "@id": "https://w3id.org/EUREF-HDC/BRUX00BEL"
+      "endpointURL": {
+        "@id": "ftp://gnss.bev.gv.at/pub/"
       },
-      "dct:checksum": {
-        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#checksum"
-      },
-      "dct:conformsTo": {
-        "@id": "https://gnss.be/PID/standard#hatanaka"
-      },
-      "dct:description": "Daily RINEX data of the GNSS station BRUX00BEL for DOY 244 of 2023",
-      "dct:issued": {
-        "@type": "xsd:dateTime",
-        "@value": "2023-09-01T00:00:00"
-      },
-      "dct:license": {
-        "@id": "https://w3id.org/EUREF-HDC/BRUX00BEL#license"
-      },
-      "dct:modified": {
-        "@type": "xsd:dateTime",
-        "@value": "2023-09-08T04:42:16"
-      },
-      "dct:title": "BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz",
-      "downloadURL": {
-        "@type": "xsd:anyURI",
-        "@value": "https://epncb.oma.be/pub/RINEX/2023/244/BRUX00BEL_R_20232440000_01D_30S_MO.crx.gz"
-      },
-      "gnss:obsData": {
-        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsdata"
-      },
-      "mediaType": "application/octet-stream",
-      "owl:versionIRI": {
-        "@type": "xsd:anyURI",
-        "@value": "https://gnss.be/vocab/2025/gnss#"
-      },
-      "temporal": {
-        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#temporal"
-      },
-      "version": "GNSS-DCAT-AP v2025 - API v1.x"
-    },
-    {
-      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsdata",
-      "@type": "gnss:OBSData",
-      "gnss:compressFormat": {
-        "@id": "https://gnss.be/PID/standard/hatanaka"
-      },
-      "gnss:frequency": {
-        "@id": "http://purl.org/cld/freq/daily"
-      },
-      "gnss:obsHeader": {
-        "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#obsheader"
-      },
-      "gnss:station": {
-        "@id": "https://w3id.org/EUREF-HDC/BRUX00BEL#station"
-      },
-      "https://gnss.be/vocab/2023/gnss#format": {
-        "@id": "https://gnss.be/PID/standard/RINEX"
-      }
-    },
-    {
-      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#checksum",
-      "@type": "dct:Checksum",
-      "dct:checksumAlgorithm": "MD5",
-      "dct:checksumValue": "0a2eae25971122aa9dad16b1b2d5d8a7"
-    },
-    {
-      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#antenna",
-      "gnss:igsModelCode": "JAVRINGANT_DM   SCIS",
-      "gnss:marker-arpEastEcc": {
-        "@type": "xsd:float",
-        "@value": "0.0"
-      },
-      "gnss:marker-arpNorthEcc": {
-        "@type": "xsd:float",
-        "@value": "0.001"
-      },
-      "gnss:marker-arpUpEcc": {
-        "@type": "xsd:float",
-        "@value": "0.4689"
+      "schema:identifier": {
+        "@id": "https://w3id.org/moid/datadistributor.6409a3893fe0d347d90261de"
       }
     },
     {
       "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#receiver",
-      "gnss:firmware_version": "5.5.0",
+      "@type": "gnss:Receiver",
+      "gnss:firmwareVersion": "5.5.0",
       "gnss:igsModelCode": "SEPT POLARX5TR"
+    },
+    {
+      "@id": "https://w3id.org/EUREF-HDC/2023/244/BRUX00BEL_2023244_01D_30S_R3#service",
+      "@type": "DataService",
+      "dct:accessRights": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
+      },
+      "dct:creator": {
+        "@id": "https://ror.org/00hjks330"
+      },
+      "dct:description": {
+        "@language": "en",
+        "@value": "Linked data endpoint for the daily RINEX data of the EUREF Permanent GNSS Network Historical Data Center"
+      },
+      "dct:publisher": {
+        "@id": "https://ror.org/00hjks330"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "EPN (meta)data endpoint"
+      },
+      "endpointDescription": [
+        {
+          "@id": "https://gnss.be/documentation.php"
+        },
+        {
+          "@id": "https://gnss.be/api/v1/epn/doc"
+        },
+        {
+          "@id": "https://gnss.be/api/v1/epn/doc/swagger/swagger.yaml"
+        }
+      ],
+      "endpointURL": {
+        "@id": "https://gnss.be/api/v1/epn/distribution/BRUX00BEL/2023/244/3"
+      },
+      "keyword": [
+        "JSON-LD",
+        "244",
+        "24 h",
+        "JSON",
+        "GNSS Dataset",
+        "BRUX00BEL",
+        "EPN Historical Data Center",
+        "API",
+        "observation data",
+        "30 s",
+        "2023",
+        "REST",
+        "search-endpoint"
+      ],
+      "owl:versionInfo": {
+        "@type": "xsd:anyURI",
+        "@value": "https://gnss.be/APIchangelog.php#V1.2"
+      },
+      "servesDataset": {
+        "@id": "https://w3id.org/EUREF-HDC/BRUX00BEL"
+      },
+      "version": "API V1.2"
     }
   ]
 }

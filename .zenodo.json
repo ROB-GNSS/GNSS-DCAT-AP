@@ -1,10 +1,10 @@
 {
     "description": "DCAT-AP extension for GNSS observation data",
     "license": "other-open",
-    "title": "ROB-GNSS/GNSS-DCAT-AP: V0.4",
-    "version": "V0.4",
+    "title": "ROB-GNSS/GNSS-DCAT-AP: V0.5",
+    "version": "V0.5",
     "upload_type": "software",
-    "publication_date": "2025-07-29",
+    "publication_date": "2026-12-22",
     "creators": [
         {
             "affiliation": "Royal Observatory of Belgium",

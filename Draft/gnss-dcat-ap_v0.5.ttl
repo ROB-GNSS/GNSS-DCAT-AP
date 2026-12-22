@@ -8,7 +8,7 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix schema: <https://schema.org/> .
+@prefix schema: <http://schema.org/> .
 @prefix dqv: <http://www.w3.org/ns/dqv#> .
 
 <https://gnss.be/vocab/gnss-dcat-ap>
@@ -132,7 +132,7 @@ dcat:DataService
   rdfs:label "GNSS obs header - antenna"@en, "Station -antenna"@en ;
   rdfs:range <https://gnss.be/vocab/2025/gnss#Antenna>, <https://www.fair-gnss.oma.be/gnss-dcat-ap/vocabulary/geo#Antenna> .
 
-dcat:servesdataset
+dcat:servesDataset
   a rdf:Property ;
   ns0:usageNote "Recommended property. A collection of data that this data service can distribute."@en ;
   rdfs:label "Data Service - serves dataset"@en .
@@ -145,7 +145,7 @@ dcat:servesdataset
   rdfs:label "GNSS obs header - RINEX sub-version"@en ;
   rdfs:range rdfs:Literal .
 
-<https://gnss.be/vocab/2025/gnss#gnss:marker-arpNorthEcc>
+<https://gnss.be/vocab/2025/gnss#marker-arpNorthEcc>
   a owl:Property ;
   rdfs:comment "Recommended property. Distance from the ARP  to the marker - North component"@en ;
   rdfs:domain <https://gnss.be/vocab/2025/gnss#Antenna> ;
@@ -158,7 +158,7 @@ dc:conformsTo
   ns0:usageNote "Optional property. This property refers to an established schema to which the described Distribution conforms."@en, "Optional property. This property refers to an implementing rule or other specification."@en ;
   rdfs:label "Dataset - conforms to"@en, "Distribution - linked schemas"@en .
 
-<https://gnss.be/vocab/2025/gnss#gnss:marker-arpUpEcc>
+<https://gnss.be/vocab/2025/gnss#marker-arpUpEcc>
   a owl:Property ;
   rdfs:comment "Recommended property. Distance from the ARP  to the marker - Up component"@en ;
   rdfs:domain <https://gnss.be/vocab/2025/gnss#Antenna> ;
@@ -188,11 +188,11 @@ ns1:versionNotes
   a owl:Property ;
   rdfs:comment "Optional property. Description of the differences between current and a previous version of the RINEX header"@en ;
   rdfs:domain <https://gnss.be/vocab/2025/gnss#OBSHeader> ;
-  rdfs:isDefinedBy ns1:versioNotes ;
+  rdfs:isDefinedBy ns1:versionNotes ;
   rdfs:label "GNSS obs header - version notes"@en ;
   rdfs:range rdfs:Literal .
 
-ns1:versioNotes
+ns1:versionNotes
   a rdf:Property ;
   ns0:usageNote "Optional property. This property contains a description of the differences between this version and a previous version of the Dataset. This property can be repeated for parallel language versions of the version notes."@en ;
   rdfs:label "Dataset - version notes"@en .
@@ -273,7 +273,7 @@ dc:type
   rdfs:domain <https://gnss.be/vocab/2025/gnss#OBSData> ;
   rdfs:isDefinedBy <https://gnss.be/vocab/2025/gnss#> ;
   rdfs:label "GNSS obs data - format"@en ;
-  rdfs:range rdfs:Literal .
+  rdfs:range dc:Standard .
 
 <https://www.fair-gnss.oma.be/gnss-dcat-ap/vocabulary/geo#description>
   a owl:Property ;
@@ -289,7 +289,7 @@ dc:type
   rdfs:domain <https://gnss.be/vocab/2025/gnss#OBSHeader> ;
   rdfs:isDefinedBy <https://gnss.be/vocab/2025/gnss#> ;
   rdfs:label "GNSS obs header - issued date"@en ;
-  rdfs:range xsd:date .
+  rdfs:range xsd:dateTime .
 
 <https://www.fair-gnss.oma.be/gnss-dcat-ap/vocabulary/geo#height>
   a owl:Property ;
@@ -325,14 +325,6 @@ dc:title
   a rdf:Property ;
   ns0:usageNote "Mandatory property. This property contains a name given to the Data Service. This property can be repeated for parallel language versions of the name."@en, "Mandatory property. This property contains a name given to the Catalogue. This property can be repeated for parallel language versions of the name."@en, "Mandatory property. This property contains a name given to the Dataset. This property can be repeated for parallel language versions of the name."@en, "Optional property. This property contains a name given to the Distribution. This property can be repeated for parallel language versions of the description."@en, "Mandatory property. This property contains a name of the category scheme. May be repeated for different versions of the name."@en ;
   rdfs:label "Data Service - title"@en, "Catalogue - title"@en, "Dataset - title"@en, "Distribution - title"@en, "Category Scheme - title"@en .
-
-<https://gnss.be/vocab/2025/gnss#marker-arpUpEcc>
-  a owl:Property ;
-  rdfs:comment """Recommended property. Antenna and radome name (e.g. TRM57971.00 	NONE)"""@en ;
-  rdfs:domain <https://gnss.be/vocab/2025/gnss#Antenna> ;
-  rdfs:isDefinedBy <https://gnss.be/vocab/2025/gnss#> ;
-  rdfs:label "Antenna - marker-ARP Up Ecc."@en ;
-  rdfs:range xsd:float .
 
 <https://gnss.be/vocab/2025/gnss#pgmName>
   a owl:Property ;
@@ -414,7 +406,7 @@ skos:prefLabel
   rdfs:label "Antenna from GeodesyML - antenna cable length"@en ;
   rdfs:range xsd:double .
 
-<"http://purl.org/dc/terms/description>
+dc:description
   a rdf:Property ;
   ns0:usageNote "Optional property. This property contains a free-text account of the Catalogue. This property can be repeated for parallel language versions of the description."@en ;
   rdfs:label "Data Service - description"@en .
@@ -472,13 +464,13 @@ foaf:homepage
   ns0:usageNote "Recommended property. This property refers to a web page that acts as the main page for the Catalogue."@en ;
   rdfs:label "Catalogue - homepage"@en .
 
-<https://gnss.be/vocab/2025/gnss#gnss:marker-arpEastEcc>
+<https://gnss.be/vocab/2025/gnss#marker-arpEastEcc>
   a owl:Property ;
   rdfs:comment "Recommended property. Distance from the ARP  to the marker - East component"@en ;
   rdfs:domain <https://gnss.be/vocab/2025/gnss#Antenna> ;
   rdfs:isDefinedBy <https://gnss.be/vocab/2025/gnss#> ;
   rdfs:label "Antenna - marker-ARP East Ecc."@en ;
-  rdfs:range rdfs:Literal .
+  rdfs:range xsd:float .
 
 dc:modified
   a rdf:Property ;
@@ -677,7 +669,7 @@ dcat:endpointURL
   ns0:usageNote "Mandatory property. The root location or primary endpoint of the service (an IRI)."@en ;
   rdfs:label "Data Service - endpoint URL"@en .
 
-<https://www.fair-gnss.oma.be/gnss-dcat-ap/vocabulary/geo#marker-arpUptEcc>
+<https://www.fair-gnss.oma.be/gnss-dcat-ap/vocabulary/geo#marker-arpUpEcc>
   a owl:Property ;
   rdfs:comment "Recommended property. Distance from the ARP to the marker - Up component"@en ;
   rdfs:domain <https://www.fair-gnss.oma.be/gnss-dcat-ap/vocabulary/geo#Antenna> ;
@@ -689,7 +681,7 @@ dcat:endpointURL
   a owl:Property ;
   rdfs:comment "Optional property. Fault zones nearby (e.g. NO)"@en ;
   rdfs:domain <https://www.fair-gnss.oma.be/gnss-dcat-ap/vocabulary/geo#Monument> ;
-  rdfs:isDefinedBy <https://www.geo.be/gnss-dcat-ap/vocabulary/gnss#> ;
+  rdfs:isDefinedBy <https://gnss.be/vocab/2025/gnss#> ;
   rdfs:label "Monument from GeodesyML - fault zones nearby"@en ;
   rdfs:range rdfs:Literal .
 
@@ -844,7 +836,7 @@ dc:rights
 
 dcat:theme
   a rdf:Property ;
-  ns0:usageNote "Recommended property. This property refers to a category of the Dataset. A Dataset may be associated with multiple themes. Subproperty of dct:subject.<"@en ;
+  ns0:usageNote "Recommended property. This property refers to a category of the Dataset. A Dataset may be associated with multiple themes. Subproperty of dct:subject."@en ;
   rdfs:label "Dataset - theme/categor"@en .
 
 <http://spdx.org/rdf/terms#Checksum>
